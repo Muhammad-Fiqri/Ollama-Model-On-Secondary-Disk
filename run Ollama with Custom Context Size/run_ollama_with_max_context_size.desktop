@@ -1,0 +1,17 @@
+[Desktop Entry]
+Comment[en_US]=
+Comment=
+Exec='/mnt/Work/Applications/Ollama/run Ollama with Custom Context Size/run_ollama.sh'
+GenericName[en_US]=
+GenericName=
+Icon=system-run
+MimeType=
+Name[en_US]=run_ollama_with_max_context_size
+Name=run_ollama_with_max_context_size
+Path=
+StartupNotify=true
+Terminal=true
+TerminalOptions=
+Type=Application
+X-KDE-SubstituteUID=false
+X-KDE-Username=
